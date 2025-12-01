@@ -1,0 +1,40 @@
+form{
+    width: 300px;
+    padding: 50px;
+    margin: 20px auto;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+input{
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    padding: 8px;
+    border: 1px solid black;
+}
+
+input:focus{
+    border-color: aqua;
+}
+
+#btn{
+    width: 100%;
+    padding: 8px;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+}
+
+#btn:hover{
+    background-color: #333;
+}
+
+label{
+    display: block;
+    font-size: 14px;
+}

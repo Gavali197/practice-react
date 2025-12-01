@@ -1,0 +1,67 @@
+[
+    {
+        "id": 1,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    },
+
+    
+    {
+        "id": 2,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    },
+
+    
+    {
+        "id": 3,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    },
+
+
+    
+    {
+        "id": 4,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    },
+
+
+    
+    {
+        "id": 5,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    },
+
+
+    
+    {
+        "id": 6,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    },
+
+
+    
+    {
+        "id": 7,
+        "product" : "Iphone",
+        "price": 46250,
+        "Category" : "Mobile",
+        "Launch" : 2025
+    }
+]
